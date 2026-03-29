@@ -1,0 +1,1 @@
+`docker compose -f docker-compose.yml --env-file ./connect-config/environment.env up`

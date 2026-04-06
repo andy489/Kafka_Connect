@@ -23,7 +23,7 @@
 ### Question 3:
 **What is the main difference between a Source Connector and a Sink Connector?**
 
-- [x] Source connectors pull tada into Kafka, while sink connectors push data out of Kafka  
+- [x] Source connectors pull data into Kafka, while sink connectors push data out of Kafka  
 - [ ] Sink connectors are only in standalone mode
 - [ ] Source connectors require a Kafka topic, but sink connectors do not
 

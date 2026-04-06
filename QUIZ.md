@@ -70,7 +70,7 @@
 - [ ] Kafka brokers will automatically restart the failed worker
 
 > **📘**  
-> In distribution mode, if a worker goes down, Kafka COnnect rebalances the connectors and tasks to other available workers. This happens automatically using the internal config and status topics.
+> In distribution mode, if a worker goes down, Kafka Connect rebalances the connectors and tasks to other available workers. This happens automatically using the internal config and status topics.
 
 ### Question 3:
 **How do Kafka Connect workers share connector configuration and task status in Distributed mode?**
